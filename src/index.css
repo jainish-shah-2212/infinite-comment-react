@@ -11,3 +11,17 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+
+.comment{
+  display: flex;
+  flex-direction: column;
+  max-width: 9rem;
+  margin: 0.5rem;
+  text-align: left;
+}
+
+.comment .actions {
+  display: flex;
+  align-items: center;
+}
